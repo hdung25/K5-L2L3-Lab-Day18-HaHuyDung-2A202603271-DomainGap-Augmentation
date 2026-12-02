@@ -100,6 +100,3 @@ Kết luận có bằng chứng: (1) gap giữa simulator và ảnh thật rất
 
 Giới hạn của bằng chứng: tập so sánh chỉ có 24 ảnh với 27 person, nên một person tìm đúng hay sai đã làm AP50 person đổi khoảng 3–4 điểm. Cùng một cấu hình chạy hai seed cho 62.5 và 58.7, nên mọi chênh lệch dưới khoảng 4 điểm (lật ngang, style hist, `real: 3`, và cả 1.5 điểm giữa có synth và không synth ở 640 px) đều không phân biệt được với nhiễu. Ngoài ra, tôi so 14 lượt rồi chọn cấu hình cao nhất trên **cùng** 24 ảnh này, nên con số 62.5 bị thiên lệch lạc quan do chọn lọc. Trung bình hai seed của cấu hình chọn là khoảng 60.6, tức khoảng +14 so với `real_only`, và kết quả trên tập chấm riêng của Coach nhiều khả năng sẽ gần mức này hơn. Để kết luận chắc chắn cần chạy nhiều seed cho mỗi cấu hình hoặc có một tập kiểm tra độc lập, không dùng để chọn cấu hình.
 
----
-
-Công cụ đã dùng: Claude Code (model Claude Opus 5.5 của Anthropic) hỗ trợ đọc mã lab, rà nhãn (phóng to từng vùng ảnh để quyết định giữ, chỉnh, thêm, xóa box rồi ghi XML theo định dạng CVAT 1.1), viết cấu hình thử nghiệm, chạy train trên GPU máy cá nhân và soạn báo cáo này.
