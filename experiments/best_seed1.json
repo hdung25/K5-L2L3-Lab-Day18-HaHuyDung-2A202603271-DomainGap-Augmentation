@@ -1,0 +1,24 @@
+{
+  "note": "Bản sao y hệt style_real3_long640, train với --seed 1 (đổi cả nhóm 100 ảnh synth được chọn) để ước lượng độ dao động của AP50 do lấy mẫu và khởi tạo.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "hist",
+    "apply_to": "synth"
+  },
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

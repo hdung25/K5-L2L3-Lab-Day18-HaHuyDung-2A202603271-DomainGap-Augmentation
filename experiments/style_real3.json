@@ -1,0 +1,24 @@
+{
+  "note": "Từ mix100_day_style lặp 30 ảnh thật 3 lần (real=3): ảnh thật chỉ chiếm 13% lượt train, tăng tỉ trọng domain đích để model không bị kéo về synth.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "hist",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

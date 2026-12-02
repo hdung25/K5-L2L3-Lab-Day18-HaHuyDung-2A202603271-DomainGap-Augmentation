@@ -1,0 +1,80 @@
+{
+  "name": "mix100_day",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ 100 ảnh synthetic nhưng chỉ lấy ảnh ban ngày (night=0) vì 24 ảnh test thật đều chụp ban ngày; ảnh đêm/sương có thể là nhiễu domain.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 192,
+  "labels": "fb08df5ae7af",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 8,
+        "fp": 12,
+        "ap50": 38.3,
+        "recall": 29.6,
+        "precision": 40.0
+      },
+      "car": {
+        "support": 110,
+        "tp": 62,
+        "fp": 15,
+        "ap50": 62.4,
+        "recall": 56.4,
+        "precision": 80.5
+      },
+      "all": {
+        "support": 137,
+        "tp": 70,
+        "fp": 27,
+        "ap50": 50.3,
+        "recall": 51.1,
+        "precision": 72.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

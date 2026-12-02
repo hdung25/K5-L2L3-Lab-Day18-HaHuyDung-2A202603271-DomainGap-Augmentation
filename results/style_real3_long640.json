@@ -1,0 +1,91 @@
+{
+  "name": "style_real3_long640",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ style_real3_long tăng imgsz 480 lên 640: car trong ảnh thật cao trung vị chỉ ~19px, phóng ảnh lên giúp đặc trưng vật nhỏ rõ hơn ở stride 8.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "hist",
+      "apply_to": "synth"
+    },
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 418,
+  "labels": "fb08df5ae7af",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 14,
+        "fp": 13,
+        "ap50": 45.9,
+        "recall": 51.9,
+        "precision": 51.9
+      },
+      "car": {
+        "support": 110,
+        "tp": 76,
+        "fp": 12,
+        "ap50": 79.2,
+        "recall": 69.1,
+        "precision": 86.4
+      },
+      "all": {
+        "support": 137,
+        "tp": 90,
+        "fp": 25,
+        "ap50": 62.5,
+        "recall": 65.7,
+        "precision": 78.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

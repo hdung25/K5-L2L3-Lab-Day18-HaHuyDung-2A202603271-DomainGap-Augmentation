@@ -1,0 +1,91 @@
+{
+  "name": "style_real3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ mix100_day_style lặp 30 ảnh thật 3 lần (real=3): ảnh thật chỉ chiếm 13% lượt train, tăng tỉ trọng domain đích để model không bị kéo về synth.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "hist",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 238,
+  "labels": "fb08df5ae7af",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 13,
+        "fp": 12,
+        "ap50": 40.9,
+        "recall": 48.1,
+        "precision": 52.0
+      },
+      "car": {
+        "support": 110,
+        "tp": 67,
+        "fp": 19,
+        "ap50": 68.6,
+        "recall": 60.9,
+        "precision": 77.9
+      },
+      "all": {
+        "support": 137,
+        "tp": 80,
+        "fp": 31,
+        "ap50": 54.8,
+        "recall": 58.4,
+        "precision": 72.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      }
+    }
+  }
+}

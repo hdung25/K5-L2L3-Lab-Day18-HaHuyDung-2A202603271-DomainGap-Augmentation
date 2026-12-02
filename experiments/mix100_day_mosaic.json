@@ -1,0 +1,10 @@
+{
+  "note": "Augmentation nâng cao: thêm mosaic=1.0 vào cấu hình simple; ghép 4 ảnh làm vật thể nhỏ đi và trộn ngữ cảnh thật/synth trong cùng một ảnh, kỳ vọng tăng recall vật nhỏ.",
+  "real": 1,
+  "synth": {"count": 100, "night": 0},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "translate": 0.1, "scale": 0.5, "mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

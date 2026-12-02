@@ -1,0 +1,24 @@
+{
+  "note": "Từ style_real3_long tăng imgsz 480 lên 640: car trong ảnh thật cao trung vị chỉ ~19px, phóng ảnh lên giúp đặc trưng vật nhỏ rõ hơn ở stride 8.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "hist",
+    "apply_to": "synth"
+  },
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

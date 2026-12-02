@@ -1,0 +1,91 @@
+{
+  "name": "best_seed1",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Bản sao y hệt style_real3_long640, train với --seed 1 (đổi cả nhóm 100 ảnh synth được chọn) để ước lượng độ dao động của AP50 do lấy mẫu và khởi tạo.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "hist",
+      "apply_to": "synth"
+    },
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 345,
+  "labels": "fb08df5ae7af",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 13,
+        "fp": 13,
+        "ap50": 42.4,
+        "recall": 48.1,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 110,
+        "tp": 74,
+        "fp": 17,
+        "ap50": 75.0,
+        "recall": 67.3,
+        "precision": 81.3
+      },
+      "all": {
+        "support": 137,
+        "tp": 87,
+        "fp": 30,
+        "ap50": 58.7,
+        "recall": 63.5,
+        "precision": 74.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 96.2,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 1,
+        "ap50": 97.9,
+        "recall": 93.8,
+        "precision": 97.8
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Từ style_real3_long640 mở băng toàn bộ backbone (freeze 0): domain thật khác COCO và synth, cho phép các tầng đầu thích nghi màu/kết cấu có thể tăng thêm AP50 thật.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "hist",
+    "apply_to": "synth"
+  },
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 0
+}

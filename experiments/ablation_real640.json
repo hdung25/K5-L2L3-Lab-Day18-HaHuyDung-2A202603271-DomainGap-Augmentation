@@ -1,0 +1,19 @@
+{
+  "note": "Ablation: giữ y nguyên style_real3_long640 nhưng bỏ hết synthetic (synth.count=0, bỏ offline) để tách phần cải thiện do imgsz/iterations khỏi phần do synth.",
+  "real": 3,
+  "synth": {
+    "count": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

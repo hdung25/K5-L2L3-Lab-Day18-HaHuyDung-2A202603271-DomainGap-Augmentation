@@ -1,0 +1,86 @@
+{
+  "name": "ablation_real640",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Ablation: giữ y nguyên style_real3_long640 nhưng bỏ hết synthetic (synth.count=0, bỏ offline) để tách phần cải thiện do imgsz/iterations khỏi phần do synth.",
+    "real": 3,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {},
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 394,
+  "labels": "fb08df5ae7af",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 16,
+        "fp": 21,
+        "ap50": 49.0,
+        "recall": 59.3,
+        "precision": 43.2
+      },
+      "car": {
+        "support": 110,
+        "tp": 76,
+        "fp": 18,
+        "ap50": 73.1,
+        "recall": 69.1,
+        "precision": 80.9
+      },
+      "all": {
+        "support": 137,
+        "tp": 92,
+        "fp": 39,
+        "ap50": 61.0,
+        "recall": 67.2,
+        "precision": 70.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 22,
+        "fp": 4,
+        "ap50": 94.0,
+        "recall": 84.6,
+        "precision": 84.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 8,
+        "ap50": 95.2,
+        "recall": 95.5,
+        "precision": 72.4
+      },
+      "all": {
+        "support": 48,
+        "tp": 43,
+        "fp": 12,
+        "ap50": 94.6,
+        "recall": 89.6,
+        "precision": 78.2
+      }
+    }
+  }
+}
